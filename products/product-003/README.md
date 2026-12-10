@@ -8,4 +8,6 @@ Read this product's [guide](guide.md), set up your [environment](../../guides/co
 [guide.md](../product-009/guide.md)
 {% endcontent-ref %}
 
-This should also be a [link](https://gitbook-x-dev-taran.firebaseapp.com/s/eOpxoYUEZRXbKvw6r8ah/authentication).
+This should also be a [link](../../api/endpoints/auth.md).
+
+{% include "../product-002/.gitbook/includes/product-note.md" %}

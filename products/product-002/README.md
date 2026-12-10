@@ -10,3 +10,5 @@ Read this product's [guide](guide.md), set up your [environment](../../guides/co
 
 This should be a [link](../../api/endpoints/auth.md)
 
+
+{% include ".gitbook/includes/product-note.md" %}

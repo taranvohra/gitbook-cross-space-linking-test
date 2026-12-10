@@ -9,3 +9,5 @@ Read this product's [guide](guide.md), set up your [environment](../../guides/co
 {% endcontent-ref %}
 
 New Paragraph
+
+{% include "../../api/.gitbook/includes/token-warning.md" %}
