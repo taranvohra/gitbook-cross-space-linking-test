@@ -9,5 +9,5 @@ Previous: [Product 004 FAQ](../product-004/faq.md).
 Links in code are never rewritten: `../product-004/faq.md`
 
 ```markdown
-[Guide](../product-006/guide.md)
+[Guide](../product-001/guide.md)
 ```
