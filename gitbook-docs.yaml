@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Cross-space linking test
+  title: CR<>PR
   structure:
     - type: section
       key: section-guides
