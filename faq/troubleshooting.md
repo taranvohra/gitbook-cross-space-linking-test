@@ -12,6 +12,10 @@ Links in code are never rewritten: `../guides/quickstart.md`
 ```
 {% endcode %}
 
+## Not found
+
+A `404` usually means the token cannot see the resource. Check the token's scopes.
+
 ## Rate limited
 
 If requests fail with `429 Too Many Requests`, wait for the number of seconds in the `Retry-After` header before retrying.
