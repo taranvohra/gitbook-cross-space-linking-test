@@ -9,3 +9,7 @@ Configure the [environment](../guides/configuration/environment.md#variables) be
 {% endcontent-ref %}
 
 {% include "../guides/.gitbook/includes/next-steps.md" %}
+
+## Retries
+
+The client retries `429` and `5xx` responses up to three times, with exponential backoff.
