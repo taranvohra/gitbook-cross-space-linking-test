@@ -9,3 +9,7 @@ Links in code are never rewritten: `../guides/quickstart.md`
 ```markdown
 [Quickstart](../guides/quickstart.md)
 ```
+
+## Rate limited
+
+If requests fail with `429 Too Many Requests`, wait for the number of seconds in the `Retry-After` header before retrying.
