@@ -4,6 +4,10 @@
 
 Install the CLI, then [create an API token](../api/endpoints/auth.md#api-tokens).
 
+## Verify
+
+Run `example-cli whoami` to check that your token works.
+
 ## Configure
 
 Point the CLI at the [users endpoint](../api/endpoints/users.md) and read what changed in the [2026 changelog](../changelog/2026.md).
