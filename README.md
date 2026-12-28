@@ -49,3 +49,4 @@ This file is outside every space, so link repairs never change it: [Quickstart](
 7. **Race.** Right after step 5, edit a few product pages that link to Authentication, for example `products/product-001/guide.md` (the `#oauth` link). Their exports keep `../../api/auth.md#oauth`, and the pages nobody edited keep their repaired links too.
 8. **Chain.** Change the slug of a product's `setup/advanced.md`, for example in **Product 050**. Only the previous product's `setup/advanced.md` and the few random products linking to it are rewritten.
 9. **Repeat moves.** Move `api/auth.md` back to `authentication`, then again, and check each commit rewrites the same files and nothing else.
+<!-- staging-test: code-only push after CR -> PR export -->
