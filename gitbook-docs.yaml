@@ -6,7 +6,6 @@ site:
       key: section-guides
       title: Guides
       path: guides
-      default: true
       children:
         - type: space
           key: space-guides
@@ -19,6 +18,7 @@ site:
       key: section-api
       title: API
       path: api
+      default: true
       children:
         - type: space
           key: space-api
